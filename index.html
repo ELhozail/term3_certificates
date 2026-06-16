@@ -10,23 +10,24 @@
 *{box-sizing:border-box} body{margin:0;font-family:'Cairo',Tahoma,Arial,sans-serif;background:radial-gradient(circle at top right,#eef5ff 0,#f8fbff 28%,#f4f6fb 60%,#edf2f9 100%);color:var(--ink);min-height:100vh;}
 .hero{max-width:980px;margin:24px auto 14px;padding:24px;border-radius:28px;background:linear-gradient(135deg,var(--blue),var(--blue2));color:white;box-shadow:0 18px 45px rgba(15,47,95,.22);position:relative;overflow:hidden;text-align:center;}
 .hero:before{content:"";position:absolute;inset:-80px auto auto -80px;width:240px;height:240px;border-radius:50%;background:rgba(200,155,45,.25)}.hero:after{content:"";position:absolute;right:-40px;bottom:-75px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.10)}
-.school{font-size:30px;font-weight:900;letter-spacing:.3px;position:relative}.term{font-size:21px;font-weight:800;color:#ffe7a4;margin-top:4px;position:relative}.wish{max-width:760px;margin:12px auto 0;line-height:1.9;font-size:16px;position:relative;color:#f7fbff}.stamp{display:inline-block;margin-top:12px;padding:7px 18px;border:1px solid rgba(255,231,164,.75);border-radius:999px;color:#ffe7a4;font-weight:800;position:relative;background:rgba(255,255,255,.07)}
+.school{font-size:30px;font-weight:900;letter-spacing:.3px;position:relative}.term{font-size:21px;font-weight:800;color:#ffe7a4;margin-top:4px;position:relative}.class-line{position:relative;margin-top:7px;font-weight:900;color:#fff;font-size:17px}.wish{max-width:760px;margin:12px auto 0;line-height:1.9;font-size:16px;position:relative;color:#f7fbff}.stamp{display:inline-block;margin-top:12px;padding:7px 18px;border:1px solid rgba(255,231,164,.75);border-radius:999px;color:#ffe7a4;font-weight:800;position:relative;background:rgba(255,255,255,.07)}
 .panel{max-width:980px;margin:0 auto 26px;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);border:1px solid #e6ebf3;border-radius:24px;padding:20px;box-shadow:0 12px 35px rgba(31,54,92,.12)}
 .search{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap}.search input{width:min(360px,100%);height:54px;border:2px solid #d8e0ec;border-radius:16px;font-size:20px;text-align:center;font-weight:800;letter-spacing:2px;outline:0;background:white;direction:ltr}.search input:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(200,155,45,.15)}button{height:54px;border:0;border-radius:16px;padding:0 24px;background:linear-gradient(135deg,var(--gold),#e7c76a);color:#182032;font-size:17px;font-weight:900;cursor:pointer;box-shadow:0 8px 18px rgba(200,155,45,.24)}button.secondary{background:linear-gradient(135deg,#163b72,#0f2f5f);color:white}.hint{margin:12px 0 0;text-align:center;color:var(--muted);font-size:14px}.message{text-align:center;margin-top:14px;font-weight:800;color:var(--red)}
-.certificate{max-width:980px;margin:0 auto 50px;background:white;border-radius:22px;padding:28px;border:1px solid #dde5f0;box-shadow:0 18px 45px rgba(28,44,72,.14);display:none;position:relative;overflow:hidden}.certificate:before{content:"";position:absolute;inset:12px;border:2px solid rgba(200,155,45,.55);border-radius:18px;pointer-events:none}.cert-inner{position:relative;z-index:1}.cert-head{text-align:center;border-bottom:3px double var(--gold);padding-bottom:16px;margin-bottom:18px}.cert-title{font-size:27px;font-weight:900;color:var(--blue);}.cert-sub{font-weight:800;color:var(--gold);font-size:18px;margin-top:2px}.top-grid{display:grid;grid-template-columns:1fr 160px;gap:16px;align-items:stretch;margin:18px 0}.info-card,.avg-card{border:1px solid #e3e8f0;border-radius:18px;padding:16px;background:#fbfcff}.info-row{display:flex;gap:8px;margin:6px 0;font-size:17px}.label{font-weight:900;color:var(--blue);min-width:105px}.value{font-weight:800}.avg-card{text-align:center;background:linear-gradient(180deg,#fff9e8,#ffffff)}.avg-num{font-size:44px;font-weight:900;color:var(--blue);line-height:1}.avg-label{font-weight:900;color:var(--gold);margin-top:5px}.avg-rating{display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;background:#ecfdf3;color:var(--green);font-weight:900}
+.certificate{max-width:980px;margin:0 auto 50px;background:white;border-radius:22px;padding:28px;border:1px solid #dde5f0;box-shadow:0 18px 45px rgba(28,44,72,.14);display:none;position:relative;overflow:hidden}.certificate:before{content:"";position:absolute;inset:12px;border:2px solid rgba(200,155,45,.55);border-radius:18px;pointer-events:none}.cert-inner{position:relative;z-index:1}.cert-head{text-align:center;border-bottom:3px double var(--gold);padding-bottom:16px;margin-bottom:18px}.cert-title{font-size:27px;font-weight:900;color:var(--blue);}.cert-sub{font-weight:800;color:var(--gold);font-size:18px;margin-top:2px}.cert-class{font-weight:900;color:#344054;margin-top:6px}.cert-wish{margin-top:8px;font-weight:800;color:#475467;line-height:1.8}.top-grid{display:grid;grid-template-columns:1fr 160px;gap:16px;align-items:stretch;margin:18px 0}.info-card,.avg-card{border:1px solid #e3e8f0;border-radius:18px;padding:16px;background:#fbfcff}.info-row{display:flex;gap:8px;margin:6px 0;font-size:17px}.label{font-weight:900;color:var(--blue);min-width:105px}.value{font-weight:800}.avg-card{text-align:center;background:linear-gradient(180deg,#fff9e8,#ffffff)}.avg-num{font-size:44px;font-weight:900;color:var(--blue);line-height:1}.avg-label{font-weight:900;color:var(--gold);margin-top:5px}.avg-rating{display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;background:#ecfdf3;color:var(--green);font-weight:900}
 table{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;border-radius:16px;border:1px solid #dfe7f1;margin-top:14px}th{background:linear-gradient(135deg,var(--blue),var(--blue2));color:white;padding:11px;font-size:15px}td{padding:10px 12px;border-bottom:1px solid #edf1f7;text-align:center;font-weight:700}td.subject{text-align:right;font-weight:900;color:var(--blue)}td.teacher{color:#475467;font-weight:700}.grade{font-size:18px;font-weight:900}.rating{font-weight:900;border-radius:999px;padding:3px 10px;display:inline-block;background:#f1f5f9}.rating.excellent{background:#ecfdf3;color:#047857}.rating.verygood{background:#eff6ff;color:#1d4ed8}.rating.good{background:#fffbeb;color:#a16207}.rating.pass{background:#fff7ed;color:#c2410c}.rating.weak{background:#fef2f2;color:#b42318}
-.footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}.box{border:1px solid #e3e8f0;border-radius:16px;padding:14px;background:#fbfcff}.box h3{margin:0 0 8px;color:var(--blue);font-size:17px}.note{line-height:1.9;font-weight:700;color:#344054;min-height:84px}.sign{margin-top:18px;display:flex;justify-content:space-between;gap:12px;align-items:center;color:var(--blue);font-weight:900}.made{color:var(--gold)}
+.footer-grid{display:grid;grid-template-columns:300px 1fr;gap:14px;margin-top:16px}.box{border:1px solid #e3e8f0;border-radius:16px;padding:14px;background:#fbfcff}.box h3{margin:0 0 8px;color:var(--blue);font-size:17px}.note{line-height:2;font-weight:700;color:#344054;min-height:84px;white-space:normal;overflow:visible;word-break:normal}.sign{margin-top:18px;display:flex;justify-content:space-between;gap:12px;align-items:center;color:var(--blue);font-weight:900}.made{color:var(--gold)}
 .actions{text-align:center;margin-top:18px}.no-print{display:block}
 @media(max-width:700px){.hero,.panel,.certificate{margin-left:10px;margin-right:10px}.top-grid,.footer-grid{grid-template-columns:1fr}.school{font-size:24px}.certificate{padding:18px}.cert-title{font-size:22px}table{font-size:13px}th,td{padding:8px 5px}.sign{display:block;text-align:center}}
-@media print{body{background:white}.hero,.panel,.actions,.no-print{display:none!important}.certificate{display:block!important;box-shadow:none;border:0;margin:0;padding:18mm;width:100%;max-width:none;page-break-after:always}.certificate:before{inset:5mm}.footer-grid{grid-template-columns:1fr 1fr}button{display:none} }
+@media print{body{background:white}.hero,.panel,.actions,.no-print{display:none!important}.certificate{display:block!important;box-shadow:none;border:0;margin:0;padding:12mm;width:100%;max-width:none;page-break-after:always}.certificate:before{inset:5mm}.footer-grid{grid-template-columns:300px 1fr}button{display:none} .note{overflow:visible;white-space:normal} }
 </style>
 </head>
 <body>
 <section class="hero no-print">
   <div class="school">مدرسة النجاح الثانوية</div>
   <div class="term">بوابة شهادات الفصل الدراسي الثالث</div>
+  <div class="class-line">الصف: العاشر 3 (كيمياء وبيولوجيا وفيزياء)</div>
   <p class="wish">نتمنى لطلابنا الأعزاء وعائلاتهم الكريمة عطلة صيفية آمنة وسعيدة، مليئة بالراحة والنجاح، وأن يعودوا في العام القادم بكل نشاط وعزيمة.</p>
-  <div class="stamp">إعداد وتطوير: الأستاذ عبد الحليم الهزيل</div>
+  <div class="stamp">إعداد وتطوير: عبد الحليم الهزيل</div>
 </section>
 <section class="panel no-print">
   <div class="search">
@@ -41,13 +42,14 @@ table{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;borde
     <div class="cert-head">
       <div class="cert-title">مدرسة النجاح الثانوية</div>
       <div class="cert-sub">شهادة الفصل الدراسي الثالث</div>
-      <div style="margin-top:8px;font-weight:800;color:#475467">نتمنى لكم عطلة صيفية آمنة وسعيدة</div>
+      <div class="cert-class">الصف: العاشر 3 (كيمياء وبيولوجيا وفيزياء)</div>
+      <div class="cert-wish">نتمنى لكم عطلة صيفية آمنة وسعيدة</div>
     </div>
     <div class="top-grid">
       <div class="info-card">
         <div class="info-row"><span class="label">اسم الطالب:</span><span id="studentName" class="value"></span></div>
         <div class="info-row"><span class="label">رقم الهوية:</span><span id="studentId" class="value" style="direction:ltr"></span></div>
-        <div class="info-row"><span class="label">الصف:</span><span class="value">ي3</span></div>
+        <div class="info-row"><span class="label">الصف:</span><span class="value">العاشر 3 (كيمياء وبيولوجيا وفيزياء)</span></div>
       </div>
       <div class="avg-card">
         <div class="avg-num" id="avgNum"></div>
@@ -63,7 +65,7 @@ table{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;borde
       <div class="box"><h3>المواظبة</h3><div><b>عدد الغيابات:</b> <span id="absences"></span></div><div><b>عدد التأخرات:</b> <span id="tardies"></span></div></div>
       <div class="box"><h3>ملاحظة مربي الصف</h3><div id="teacherNote" class="note"></div></div>
     </div>
-    <div class="sign"><div>مربي الصف: الأستاذ عبد الحليم الهزيل</div><div class="made">مدرسة النجاح الثانوية</div></div>
+    <div class="sign"><div>مربي الصف: عبد الحليم الهزيل</div><div class="made">مدرسة النجاح الثانوية</div></div>
     <div class="actions no-print"><button class="secondary" onclick="window.print()">طباعة الشهادة</button></div>
   </div>
 </main>
